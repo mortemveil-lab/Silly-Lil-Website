@@ -18,7 +18,7 @@ src: url(https://dl.dropbox.com/s/kmhe7d3n18vdz5e/w95fa.woff?dl=0);
    border-width: 20px;
    border-image: url("https://dl.dropbox.com/scl/fi/6wo0voidugxmgg0a81v20/lace-border-png-37013.png?rlkey=3hn4k762e8y0v6d2v6mwrtcbr&st=5o8bpex4") 60 fill round; 
   top: 120px;
-  left: 260px;
+  left: 240px;
   width: 890px;
   height: 476px;
   position: relative;
@@ -140,7 +140,7 @@ src: url(https://dl.dropbox.com/s/klo6yfrf62916qp/02.10FEN.TTF);
   font-family: ecoder;
   position: absolute;
   top: 615px;
-  left: 1090px;
+  left: 1070px;
   z-index: 7;
  } 
 
