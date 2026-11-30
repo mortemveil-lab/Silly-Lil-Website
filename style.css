@@ -1,0 +1,256 @@
+@font-face {
+font-family:'fenotype';
+src: url(https://dl.dropbox.com/s/klo6yfrf62916qp/02.10FEN.TTF);
+}
+
+@font-face {
+  font-family: "Pixelated MS Sans Serif";
+  src: url("https://files.catbox.moe/1za99g.woff") format("woff");
+  src: url("https://files.catbox.moe/8fwbkl.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+font-family: pixel;
+src: url(https://dl.dropbox.com/s/kmhe7d3n18vdz5e/w95fa.woff?dl=0);
+}
+
+::selection {
+    background: #000000;
+    color: #FFFFFF;
+}
+
+html {
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+::-webkit-scrollbar {
+    width: 0; 
+    background: transparent; 
+}
+::-webkit-scrollbar-thumb {
+    background: transparent;
+}
+
+.my-link {
+    text-decoration: none; 
+    color: rgb(242, 241, 241);
+    font-family: "pixel";
+    display: inline-block;
+    position: absolute;
+    z-index: 8;
+    font-size: 2em;
+    top: 110px;
+    left: 210px;
+}
+
+.my-link-2 {
+    text-decoration: none; 
+    color: rgb(242, 241, 241);
+    font-family: "pixel";
+    display: inline-block;
+    position: absolute;
+    z-index: 8;
+    font-size: 2em;
+    top: 170px;
+    left: 210px;
+}
+
+.my-link-3 {
+    text-decoration: none; 
+    color: rgb(242, 241, 241);
+    font-family: "pixel";
+    display: inline-block;
+    position: absolute;
+    z-index: 8;
+    font-size: 2em;
+    top: 230px;
+    left: 210px;
+}
+
+body {
+    background-image: url('https://img.glittergfx.com/backgrounds/abstract/7jBi-bricks-abstract-by-zaman.jpg');
+    background-attachment: fixed;
+    background-repeat: repeat;
+}
+
+.container {
+    border-style: solid;
+   border-width: 20px;
+   border-image: url("https://dl.dropbox.com/scl/fi/6wo0voidugxmgg0a81v20/lace-border-png-37013.png?rlkey=3hn4k762e8y0v6d2v6mwrtcbr&st=5o8bpex4") 60 fill round; 
+  top: 225px;
+  left: 570px;
+  width: 890px;
+  height: 476px;
+  position: relative;
+  padding: 5px;
+  z-index: 4;
+}
+
+
+.container-one {
+    border-width: 1px;
+  border-style: solid;
+  border-color: rgb(0, 0, 0);
+  background-image: url('https://whatthehellyyyyyyyyyyy.carrd.co/assets/images/image24.jpg?v=9a4c6949');
+  background-repeat: repeat;
+  width: 880px;
+  position: relative;
+  left: 1px;
+  height: 400px;
+  box-shadow: 0 0 8px 8px rgb(0, 0, 0) inset;
+  z-index: 5;
+}
+ 
+#name {
+    font-family:'fenotype';
+  font-size: 2em;
+  -webkit-text-stroke: 2px  #b1b1b1;
+  color: #1a1a1a;
+  margin-top: 65px;
+  margin-left: 10px;
+  z-index: 6;
+}
+
+#main {
+    font-family:'pixel';
+  font-size: 37px;
+  -webkit-text-stroke: 2px #b1b1b1;
+  color: #b1b1b1;
+  margin-top: -425px;
+  margin-left: 530px;
+  position: relative;
+  z-index: 13;
+}
+
+#small {
+    font-family:'pixel';
+  font-size: 37px;
+  -webkit-text-stroke: 2px #b1b1b1;
+  color: #b1b1b1;
+  margin-top: -241px;
+  margin-left: 310px;
+  position: relative;
+  z-index: 13;
+}
+ 
+.outer {
+border-style: solid;
+border-width: 10px;
+border-image: url("https://dl.dropbox.com/scl/fi/6wo0voidugxmgg0a81v20/lace-border-png-37013.png?rlkey=3hn4k762e8y0v6d2v6mwrtcbr&st=5o8bpex4") 60 fill round;        
+border-radius:15px;
+width: 170px;
+height: 170px;
+margin-top: 10px;
+position: relative;
+top: -100px;
+z-index: 6;
+}
+ 
+.inner {
+ width: 100%;
+  height: 100%;
+  background-image: url('IMG LINK HERE');
+  background-size: cover;
+}
+
+.background-image {
+    background-image: url("https://whatthehellyyyyyyyyyyy.carrd.co/assets/images/image27.jpg?v=261187cf");
+    background-repeat: repeat;
+    overflow: hidden;
+    width: 875px;
+    height: 360px;
+    z-index: 5;
+    position: relative;
+    left: 1px;
+    box-shadow: 0 0 8px 8px rgb(0, 0, 0) inset;
+}
+
+* {
+  cursor: url('https://cdn.cursors-4u.net/previews/two-headed-bunny-3f64a0ed-preview-64.webp') 9 6, auto !important;
+}
+
+    .sprite {
+      background-image: url("./sprite.webp");
+      width: 100%;
+      height: 100%;
+      left: 580px;
+      top: 67px;
+      z-index: 7;
+      position: absolute;
+      pointer-events: none;
+      background-repeat: no-repeat;
+    }
+
+    .smaller-container {
+        border-style: solid;
+   border-width: 20px;
+   border-image: url("https://dl.dropbox.com/scl/fi/6wo0voidugxmgg0a81v20/lace-border-png-37013.png?rlkey=3hn4k762e8y0v6d2v6mwrtcbr&st=5o8bpex4") 60 fill round; 
+  top: 520px;
+  left: 160px;
+  width: 590px;
+  height: 327px;
+  position: absolute;
+  padding: 5px;
+  z-index: 9;
+    }
+
+.smaller-container-one {
+    border-width: 1px;
+  border-style: solid;
+  border-color: rgb(0, 0, 0);
+  background-image: url('https://whatthehellyyyyyyyyyyy.carrd.co/assets/images/image24.jpg?v=9a4c6949');
+  background-repeat: repeat;
+  width: 590px;
+  position: relative;
+  left: 1px;
+  height: 200px;
+  box-shadow: 0 0 8px 8px rgb(0, 0, 0) inset;
+  z-index: 10;
+}
+
+#small-name {
+    font-family:'fenotype';
+  font-size: 2em;
+  -webkit-text-stroke: 2px #b1b1b1;
+  color: #1a1a1a;
+  margin-top: 65px;
+  margin-left: 10px;
+  z-index: 11;
+}
+
+.smaller-background-image {
+    background-image: url("https://whatthehellyyyyyyyyyyy.carrd.co/assets/images/image27.jpg?v=261187cf");
+    background-repeat: repeat;
+    overflow: hidden;
+    width: 595px;
+    height: 220px;
+    z-index: 10;
+    position: relative;
+    left: 1px;
+    box-shadow: 0 0 8px 8px rgb(0, 0, 0) inset;
+}
+
+h1 {
+    font-family:'fenotype';
+  font-size: 3em;
+  -webkit-text-stroke: 2px #b1b1b1;
+  color: #1a1a1a;
+  margin-top: 66px;
+  margin-left: 10px;
+  position: absolute;
+  z-index: 12;
+}
+
+h2 {
+    font-family:'fenotype';
+  font-size: 3em;
+  -webkit-text-stroke: 2px #b1b1b1;
+  color: #1a1a1a;
+  margin-top: 123px;
+  margin-left: 120px;
+  position: absolute;
+  z-index: 13;
+}
+
