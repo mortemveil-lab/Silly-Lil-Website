@@ -41,8 +41,8 @@ html {
     position: absolute;
     z-index: 8;
     font-size: 2em;
-    top: 110px;
-    left: 170px;
+    top: 80px;
+    left: 140px;
 }
 
 .my-link-2 {
@@ -53,8 +53,8 @@ html {
     position: absolute;
     z-index: 8;
     font-size: 2em;
-    top: 170px;
-    left: 170px;
+    top: 140px;
+    left: 140px;
 }
 
 .my-link-3 {
@@ -65,8 +65,8 @@ html {
     position: absolute;
     z-index: 8;
     font-size: 2em;
-    top: 230px;
-    left: 170px;
+    top: 200px;
+    left: 140px;
 }
 
 body {
